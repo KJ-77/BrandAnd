@@ -22,7 +22,7 @@ src/assets/projects/<project-slug>/
 ```
 
 Use descriptive kebab-case filenames (`storefront-sign.webp`, not `IMG_2043.webp`).
-See `local/Claude/image-format-choice.md` for the format/quality rules.
+Use WebP, no wider than the sizes noted above.
 
 ### Step 2: Copy the Template
 ```bash
